@@ -1,0 +1,7 @@
+# Leonardo Cofone
+
+> Leonardo Cofone is 17, from Trento, Italy, and does research in deep learning, mainly optimization and the efficiency of deep models.
+
+- [Website](https://leonardocofone.github.io/Leonardo_Cofone/)
+- [Full profile for LLMs](https://leonardocofone.github.io/Leonardo_Cofone/llms.txt): research, experience, projects, news and links
+- [CV (PDF)](https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pdf)
